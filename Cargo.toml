@@ -34,6 +34,7 @@ num = "0.4.3"
 regex = "1.12.2"
 anyhow = "1.0.100"
 rayon = "1.11.0"
+arrayvec = "0.7.9"
 
 
 [lints.clippy]
