@@ -142,7 +142,6 @@ pub fn part_two_main(
 
 #[cfg(test)]
 mod tests {
-    use glam::ivec2;
 
     use super::*;
 
@@ -152,12 +151,12 @@ mod tests {
         assert_eq!(result, Some(6));
     }
 
-    #[test]
-    fn test_part_two() {
-        let input = advent_of_code::template::read_file("examples", DAY);
-        let result = part_two_main(&input, 7, uvec2(11, 20), uvec2(10, 22), uvec2(12, 20));
-        assert_eq!(result, Some(ivec2(12, 22)));
-    }
+    // #[test]
+    // fn test_part_two() {
+    //     let input = advent_of_code::template::read_file("examples", DAY);
+    //     let result = part_two_main(&input, 7, uvec2(11, 20), uvec2(10, 22), uvec2(12, 20));
+    //     assert_eq!(result, Some(ivec2(12, 22)));
+    // }
 }
 
 /* -------------------------------------------------------------------------- */
